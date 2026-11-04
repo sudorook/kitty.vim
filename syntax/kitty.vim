@@ -1,6 +1,6 @@
 " Vim syntax file
 " Language: Kitty
-" Version: 0.49.2
+" Version: 0.50.0
 
 " SPDX-FileCopyrightText: 2022 sudorook <daemon@nullcodon.com>
 "
@@ -115,40 +115,40 @@ syn keyword kittyKeyword contained
   \ enable_audio_bell enabled_layouts env exe_search_path
   \ file_transfer_confirmation_bypass filter_notification focus_follows_mouse
   \ font_family font_features font_size force_ltr foreground forward_stdio
-  \ hide_window_decorations inactive_border_color inactive_tab_background
-  \ inactive_tab_font_style inactive_tab_foreground inactive_text_alpha
-  \ initial_window_height initial_window_width input_delay italic_font
-  \ kitten_alias kitty_mod linux_bell_theme linux_display_server listen_on
-  \ macos_colorspace macos_custom_beam_cursor macos_dock_badge_on_bell
-  \ macos_fullscreen_ignore_safe_area_insets macos_hide_from_tasks
-  \ macos_menubar_title_max_length macos_ns_window_layer macos_option_as_alt
-  \ macos_quit_when_last_window_closed macos_show_window_title_in
-  \ macos_thicken_font macos_titlebar_color macos_traditional_fullscreen
-  \ macos_use_physical_screen_frame macos_window_resizable map map_timeout
-  \ mark1_background mark1_foreground mark2_background mark2_foreground
-  \ mark3_background mark3_foreground menu_map modify_font momentum_scroll
-  \ mouse_hide_wait mouse_map narrow_symbols notify_on_cmd_finish
-  \ open_url_with padding_fill_strategy palette_generate paste_actions
-  \ pixel_scroll placement_strategy pointer_shape_when_dragging
-  \ pointer_shape_when_grabbed progress_bar remap_modifiers
-  \ remember_window_position remember_window_size remote_control_password
-  \ repaint_delay resize_debounce_time resize_in_steps
-  \ scrollback_fill_enlarged_window scrollback_lines scrollback_pager
-  \ scrollback_pager_history_size scrollbar scrollbar_gap
-  \ scrollbar_handle_color scrollbar_handle_opacity scrollbar_hitbox_expansion
-  \ scrollbar_hover_width scrollbar_interactive scrollbar_jump_on_click
-  \ scrollbar_min_handle_height scrollbar_radius scrollbar_track_color
-  \ scrollbar_track_hover_opacity scrollbar_track_opacity scrollbar_width
-  \ select_by_word_characters select_by_word_characters_forward
-  \ selection_background selection_foreground shell shell_integration
-  \ show_hyperlink_targets single_window_margin_width
-  \ single_window_padding_width startup_session strip_trailing_spaces
-  \ symbol_map sync_to_monitor tab_activity_symbol tab_bar_align
-  \ tab_bar_background tab_bar_edge tab_bar_filter tab_bar_margin_color
-  \ tab_bar_margin_height tab_bar_margin_width tab_bar_min_tabs
-  \ tab_bar_show_new_tab_button tab_bar_style tab_fade tab_powerline_style
-  \ tab_separator tab_switch_strategy tab_title_max_length tab_title_max_lines
-  \ tab_title_template tab_title_wrap term terminfo_type
+  \ hide_window_decorations hyperlink_target_position inactive_border_color
+  \ inactive_tab_background inactive_tab_font_style inactive_tab_foreground
+  \ inactive_text_alpha initial_window_height initial_window_width input_delay
+  \ italic_font kitten_alias kitty_mod linux_bell_theme linux_display_server
+  \ listen_on macos_colorspace macos_custom_beam_cursor
+  \ macos_dock_badge_on_bell macos_fullscreen_ignore_safe_area_insets
+  \ macos_hide_from_tasks macos_menubar_title_max_length macos_ns_window_layer
+  \ macos_option_as_alt macos_quit_when_last_window_closed
+  \ macos_show_window_title_in macos_thicken_font macos_titlebar_color
+  \ macos_traditional_fullscreen macos_use_physical_screen_frame
+  \ macos_window_resizable map map_timeout mark1_background mark1_foreground
+  \ mark2_background mark2_foreground mark3_background mark3_foreground
+  \ menu_map modify_font momentum_scroll mouse_hide_wait mouse_map
+  \ narrow_symbols notify_on_cmd_finish open_url_with padding_fill_strategy
+  \ palette_generate paste_actions pixel_scroll placement_strategy
+  \ pointer_shape_when_dragging pointer_shape_when_grabbed progress_bar
+  \ remap_modifiers remember_window_position remember_window_size
+  \ remote_control_password repaint_delay resize_debounce_time resize_in_steps
+  \ restore_session_after_logout scrollback_fill_enlarged_window
+  \ scrollback_lines scrollback_pager scrollback_pager_history_size scrollbar
+  \ scrollbar_gap scrollbar_handle_color scrollbar_handle_opacity
+  \ scrollbar_hitbox_expansion scrollbar_hover_width scrollbar_interactive
+  \ scrollbar_jump_on_click scrollbar_min_handle_height scrollbar_radius
+  \ scrollbar_track_color scrollbar_track_hover_opacity
+  \ scrollbar_track_opacity scrollbar_width select_by_word_characters
+  \ select_by_word_characters_forward selection_background
+  \ selection_foreground shell shell_integration show_hyperlink_targets
+  \ single_window_margin_width single_window_padding_width startup_session
+  \ strip_trailing_spaces symbol_map sync_to_monitor tab_activity_symbol
+  \ tab_bar_align tab_bar_background tab_bar_edge tab_bar_filter
+  \ tab_bar_margin_color tab_bar_margin_height tab_bar_margin_width
+  \ tab_bar_min_tabs tab_bar_show_new_tab_button tab_bar_style tab_fade
+  \ tab_powerline_style tab_separator tab_switch_strategy tab_title_max_length
+  \ tab_title_max_lines tab_title_template tab_title_wrap term terminfo_type
   \ text_composition_strategy text_fg_override_threshold
   \ touch_scroll_multiplier transparent_background_colors undercurl_style
   \ underline_exclusion underline_hyperlinks update_check_interval url_color
@@ -196,12 +196,12 @@ syn keyword kittyAction contained
   \ scroll_page_down scroll_page_up scroll_prompt_to_bottom
   \ scroll_prompt_to_top scroll_to_mark scroll_to_prompt search_scrollback
   \ second_window select_tab send_key send_text set_background_opacity
-  \ set_colors set_tab_title set_window_title seventh_window show_error
-  \ show_first_command_output_on_screen show_kitty_doc show_kitty_env_vars
-  \ show_last_command_output show_last_non_empty_command_output
-  \ show_last_visited_command_output show_scrollback signal_child
-  \ simulate_color_scheme_preference_change sixth_window sleep
-  \ start_resizing_window swap_with_window tenth_window test_dragging
-  \ third_window toggle_fullscreen toggle_layout
+  \ set_colors set_tab_title set_window_title seventh_window shader_event
+  \ show_error show_first_command_output_on_screen show_kitty_doc
+  \ show_kitty_env_vars show_last_command_output
+  \ show_last_non_empty_command_output show_last_visited_command_output
+  \ show_scrollback signal_child simulate_color_scheme_preference_change
+  \ sixth_window sleep start_resizing_window swap_with_window tenth_window
+  \ test_dragging third_window toggle_fullscreen toggle_layout
   \ toggle_macos_secure_keyboard_entry toggle_marker toggle_maximized
   \ toggle_tab toggle_window_title_bars triplepress ungrab_keyboard

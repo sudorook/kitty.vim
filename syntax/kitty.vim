@@ -1,6 +1,6 @@
 " Vim syntax file
 " Language: Kitty
-" Version: 0.51.0
+" Version: 0.51.1
 
 " SPDX-FileCopyrightText: 2022 sudorook <daemon@nullcodon.com>
 "
@@ -166,8 +166,8 @@ syn keyword kittyKeyword contained
   \ window_title_template
 
 syn keyword kittyAction contained
-  \ change_font_size clear_selection clear_terminal click close_os_window
-  \ close_other_os_windows close_other_tabs_in_os_window
+  \ change_font_size clear_bell_indicators clear_selection clear_terminal
+  \ click close_os_window close_other_os_windows close_other_tabs_in_os_window
   \ close_other_windows_in_tab close_session close_shared_ssh_connections
   \ close_tab close_window close_window_with_confirmation combine
   \ command_palette copy_and_clear_or_interrupt copy_ansi_to_clipboard
